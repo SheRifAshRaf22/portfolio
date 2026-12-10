@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sherifashraf22.github.io/portfolio/sitemap.xml
+Sitemap: https://sherif-portfolio-e8n.pages.dev/sitemap.xml
